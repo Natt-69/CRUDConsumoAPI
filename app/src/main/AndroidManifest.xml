@@ -15,6 +15,9 @@
         android:theme="@style/Theme.ApiConsumptionExample"
         tools:targetApi="31">
         <activity
+            android:name=".MetodoDelete"
+            android:exported="false" />
+        <activity
             android:name=".MetodoPost"
             android:exported="false" />
         <activity

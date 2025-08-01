@@ -16,4 +16,9 @@
     <string name="NuCuerpoMensaje">Nuevo cuerpo del mensaje</string>
     <string name="actualizarPost">Actualizar Post</string>
     <string name="respuestaApi">Respuesta de la API:</string>
+    <string name="delete">DELETE</string>
+    <string name="eliminarPostporID">Eliminar un Post por ID</string>
+    <string name="idDelPostElimianr">ID del Post a Eliminar (ej. 1)</string>
+    <string name="eliminarPost">Eliminar Post</string>
+    <string name="crud_completo">CRUD Completo</string>
 </resources>

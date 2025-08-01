@@ -13,7 +13,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class HomeAPI extends AppCompatActivity {
 
-    Button btnGet, btnPost, btnPut;
+    Button btnGet, btnPost, btnPut, btnDelete;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -23,6 +23,7 @@ public class HomeAPI extends AppCompatActivity {
         btnGet = findViewById(R.id.btnGet);
         btnPost = findViewById(R.id.btnPost);
         btnPut = findViewById(R.id.btnPut);
+        btnDelete = findViewById(R.id.btnDelete);
 
         btnGet.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -45,6 +46,14 @@ public class HomeAPI extends AppCompatActivity {
             public void onClick(View v) {
                 Intent irPut = new Intent(HomeAPI.this, MetodoPut.class);
                 startActivity(irPut);
+            }
+        });
+
+        btnDelete.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent irDelete = new Intent(HomeAPI.this, MetodoDelete.class);
+                startActivity(irDelete);
             }
         });
 

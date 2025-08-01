@@ -12,9 +12,19 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/consumo_api"
-        android:layout_marginTop="45dp"
+        android:layout_marginTop="50dp"
         android:layout_gravity="center"
-        android:textSize="20sp"/>
+        android:textSize="30sp"
+        android:fontFamily="sans-serif-condensed-medium"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/crud_completo"
+        android:layout_marginTop="15dp"
+        android:layout_gravity="center"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
 
     <LinearLayout
         android:layout_width="wrap_content"
@@ -44,6 +54,14 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/put"
+            android:backgroundTint="@color/red"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/delete"
             android:backgroundTint="@color/red"
             android:layout_marginTop="10dp"/>
     </LinearLayout>
