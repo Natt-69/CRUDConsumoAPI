@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ApiConsumptionExample</string>
+    <string name="titulo_post">Título del Post</string>
+    <string name="cuerpo_post">Cuerpo del Post</string>
+    <string name="ingrese_el_titulo">Ingrese el Titulo</string>
+    <string name="ingrese_el_cuerpo_del_mensaje">Ingrese el Cuerpo del Mensaje</string>
+    <string name="crear_post">Crear Post</string>
+    <string name="respuesta_de_la_api">Respuesta de la API</string>
+    <string name="consumo_api">Consumo API</string>
+    <string name="activity1">Activity1</string>
+    <string name="get">GET</string>
+    <string name="post">POST</string>
+    <string name="put">PUT</string>
+    <string name="id_del_post_a_actualizar_ej_1">ID del Post a Actualizar (ej. 1)</string>
+    <string name="tituloNuevo">Nuevo título</string>
+    <string name="NuCuerpoMensaje">Nuevo cuerpo del mensaje</string>
+    <string name="actualizarPost">Actualizar Post</string>
+    <string name="respuestaApi">Respuesta de la API:</string>
+</resources>
